@@ -1,0 +1,10 @@
+{
+  "alpha": 0.6,
+  "urgencyThreshold": 0.6,
+  "importanceThreshold": 0.6,
+  "antecedenciaDiasComemorativa": 15,
+  "bonusImpresso": 0.15,
+  "bonusComemorativa": 0.25,
+  "bonusCombo": 0.10
+}
+
